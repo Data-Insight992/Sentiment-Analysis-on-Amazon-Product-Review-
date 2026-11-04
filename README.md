@@ -54,9 +54,9 @@ Model Results
 
 The following results are recorded in the saved output of NLP_Modeling.ipynb:
 Model	Accuracy	Macro F1
-Logistic Regression (C=1, max_iter=1000, class_weight='balanced')	0.881762	0.798090
-Multinomial Naive Bayes	0.869397	0.568935
-Linear SVM (random_state=42)	0.892324	0.801229
+Logistic Regression (C=1, max_iter=1000, class_weight='balanced')	0.8817	0.7980
+Multinomial Naive Bayes	0.8693	0.5689
+Linear SVM (random_state=42)	0.8923	0.8012
 
 
 On the saved test-set results, Linear SVM performs best by both accuracy and macro F1.
