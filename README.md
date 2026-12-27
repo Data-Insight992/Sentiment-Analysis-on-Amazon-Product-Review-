@@ -42,6 +42,7 @@ The exploratory notebook includes:
 In this notebook, ratings are grouped into three sentiment categories: scores 1–2 are Negative, score 3 is Neutral, and scores 4–5 are Positive.
 
 3. Binary sentiment classification (NLP_Modeling.ipynb)
+
 For the classification task, the notebook uses a binary target:
 - 0 — Negative: rating score 1 or 2
 - 1 — Positive: rating score 3, 4, or 5
